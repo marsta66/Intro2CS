@@ -27,3 +27,19 @@ elif language == "Portuguese":
 else:
     print("I don't know this language yet")
 
+#Plural Machine
+
+irregulars = {
+    "man":"men",
+    "woman":"women"
+}
+word = "chair"
+
+if word in irregulars:
+    print(irregulars[word])
+elif word[-1] in "sxz":
+    print(word + "es")
+elif word[-1] == "y" and word[-2] not in "aeiou":
+    print(word[:-1] +"ies")
+else:
+    print(word + "s")
