@@ -2,7 +2,7 @@
 plan = ["shopping", "cleaning", "laundry", "cooking", "cycling"]
 print(plan)
 print(plan[0], plan[-1])
-print(plan[1:3])
+print(plan[1:4])
 print(plan[::-1])
 plan[1] = "excercise"
 print(plan)
@@ -14,6 +14,19 @@ plan.remove("shopping")
 plan_wknd = ["cinema", "hiking"]
 print(plan + plan_wknd)
 print(plan)
+
+# part2
+city = ("Poznań", "Poland", 52.41, 16.93)
+print(city)
+print(city[0], city[-1])
+print(type(city))
+nam, count, lat, lon = (city)
+print(lat)
+print(lon)
+city_list = list(city)
+city_list[1] = "Germany"
+city = tuple(city_list)
+print(city)
 
 
 # part3
